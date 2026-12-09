@@ -12,12 +12,12 @@ printf("2) Subtract\n");
 printf("3) Multiply\n");
 printf("4) Divide\n");
 printf("0) Quit\n");
-printf("Choice: \n");
+printf("Choice: ");
 scanf("%d", &choice);
 
 if (choice == 0)
 {
-printf ("Bye!\n");
+printf("Bye!\n");
 }
 return 0;
 }
