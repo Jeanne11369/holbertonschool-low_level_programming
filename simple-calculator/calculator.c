@@ -14,10 +14,17 @@ printf("4) Divide\n");
 printf("0) Quit\n");
 printf("Choice: ");
 scanf("%d", &choice);
-
-if (choice == 0)
+do
+{
+if(choice == 0)
 {
 printf("Bye!\n");
 }
+else if (choice < 0 || choice > 4)
+{
+printf("Invalid choice\n");
+}
 return 0;
+}
+while(choice !=0);
 }
